@@ -1,0 +1,129 @@
+===========================================================
+Change Log form GYM Master - Gym Management System V19 released on 04-06-2021
+===========================================================
+- Mobile API Fixes
+	=> Fixed Registration API same username and password entry issue
+	=> Fixed ActivityList data embedded link issue
+- Fixed Get Username error when user not available 
+- Fixed View Activity page YouTube video preview
+
+===========================================================
+Change Log for GYM Master - Gym Management System V18 released on 24-11-2020
+===========================================================
+- Fixed when member add error.
+- Fixed Edit event error.
+- Fixed greater amount, negative amount, and any special character not allowed in membership payment
+- Fixed Add member button not working in staff side.
+- Added preview uploaded image feature.
+
+===========================================================
+Change Log for GYM Master - Gym Management System V17 released on 11-11-2020
+===========================================================
+- Fixed Class Booking to go back login page error.
+- Fixed Activity/Edit_activity edit time click on add more button field should fillup.
+- Fixed Report/AttendanceReport select date and end date after error message.
+- Fixed Report tab change on clicking any tab.
+- Add Payment/MembershipPayment on pay button showing due amount on amount field.
+- Fixed Member button removed on member login profile.
+- Add Workout/AddWorkout current date member workout form is show after the click on save button. 
+
+===========================================================
+Change Log for GYM Master - Gym Management System V16 released on 04-11-2020
+===========================================================
+- Licence validation added on installer page.
+- Forgot Password module added on login page.
+
+===========================================================
+Change Log for GYM Master - Gym Management System V14 released on 19-06-2020
+===========================================================
+- Add class booking module (demo as well as paid class)
+- Add hindi language.
+- Add stripe payment in membership payment.
+- Add listing in reports.
+- Take Attendance using QR code.
+- Change theme color dynamically.
+- Remind admin about coming soon membership expiration.
+- Activity video upload.
+
+===========================================================
+Change Log for GYM Master - Gym Management System V13 released on 28-01-2019
+===========================================================
+- Fixed date format issue.
+- Make mobile friendly version.
+- Fixed some cakephp related issues.
+
+===========================================================
+Change Log for GYM Master - Gym Management System V12 released on 20-08-2018
+===========================================================
+- Fixed DB issues.Updated DB for mysql strict mode.
+- Fixed GYM Members API issue.
+
+===========================================================
+Change Log for GYM Master - Gym Management System V11 released on 18-05-2018
+===========================================================
+- Fixed API Connection issue.
+- Added API for accessright.
+
+===========================================================
+Change Log for GYM Master - Gym Management System V10 released on 20-11-2017
+===========================================================
+- Fixed Date Picker issues.
+- Fixed Time Zone issues.
+- Fixed Manage Quentity issues.
+- Fixed Gym Logo and Cover Picture update issues.
+
+
+===========================================================
+Change Log for GYM Master - Gym Management System V9 released on 12-10-2017
+===========================================================
+- Fixed Api Security issues.
+
+
+===========================================================
+Change Log for GYM Master - Gym Management System V8 released on 27-09-2017
+===========================================================
+- Fixed Api Security issues.
+
+
+===========================================================
+Change Log for GYM Master - Gym Management System V7 released on 17-07-2017
+===========================================================
+- [Update] Added more mobile api features.
+
+
+===========================================================
+Change Log for GYM Master - Gym Management System V6 released on 12-07-2017
+===========================================================
+- Fixed Mobile API Issue.
+- Mobile API files are located at "gym_master/webroot/nghome" folder.
+
+===========================================================
+Change Log for GYM Master - Gym Management System  plugin V5 released on 16-03-2017
+===========================================================
+- Fixed Membership from date issue.
+- Class selection error message added in membership page.
+
+===========================================================
+Change Log for GYM Master - Gym Management System V4 released on 27-01-2017
+===========================================================
+- Added auto select current memember in add workout page.
+- Fixed add level popup issue for mozilla firefox.
+
+
+===========================================================
+Change Log for GYM Master - Gym Management System V3 released on 21-01-2017
+===========================================================
+- Fixed Accountant Role Menus Display Issue.
+- Fixed dashboard calendar birthday year issue.
+
+===========================================================
+Change Log for GYM Master - Gym Management System V2 released on 08-12-2016
+===========================================================
+- Added Language Support.
+- Added RTL Language SUpport.
+- Minor code issue fixed.
+
+===========================================================
+Change Log for GYM Master - Gym Management System V1 released on 16-11-2016
+===========================================================
+-Initial release

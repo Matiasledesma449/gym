@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<!--[if (gte IE 9)|!(IE)]><!-->
+<html lang="en">
+<!--<![endif]-->
+<head>
+<!-- Basic Page Needs
+         ================================================== -->
+<meta charset="utf-8">
+<title>Gym Management System - Documentation</title>
+<meta name="description" content="">
+<meta name="author" content="">
+<!-- Mobile Specific Metas	
+         ================================================== -->
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<!-- CSS
+         ================================================== -->
+<link rel="stylesheet" href="css/style.css" type="text/css"  media="all">
+<link rel="stylesheet" href="css/print.css" type="text/css"  media="print">
+<link href="http://fonts.googleapis.com/css?family=Roboto:100,300,400,500,700|Roboto+Slab:300,400" 
+rel="stylesheet" type="text/css">
+<!-- JS
+         ================================================== -->
+<script type="text/javascript" src="js/jquery.min.js" ></script>
+<!--[if lt IE 9]>
+      <script src="js/modernizr.custom.11889.js" type="text/javascript"></script>
+      <![endif]-->
+<!-- HTML5 Shiv events (end)-->
+<!-- Favicons
+         ================================================== -->
+<link rel="shortcut icon" href="images/favicon.ico">
+</head>
+<body>
+<!-- Primary Page Layout
+         ================================================== -->
+<div id="wrap" class="colorskin-0">
+  <!-- end-header -->
+  <section class="container">
+    <div class="row">
+      <div id="header-sm">
+        <div class="col-md-3 logo"> <a href="index.html"><img src="images/mojoomla_logo.jpg" width="150" id="img-logo" alt="logo"></a> </div>
+        <div class="col-md-8 col-md-offset-1 desc">
+          <h4 class="slight">Gym Management System</h4>
+          <h5 class="slight"><small> Documented by Mojoomla - at October 09 2015</small></h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <aside id="side-nav">
+          <div class="logo"> <img src="images/mojoomla_logo.png" id="img-logo" alt="mojoomla" style="margin-bottom:20px;"> </div>
+          <ul id="top-menu">
+            <li><a class="current" href="#Introduction">Introduction</a></li>
+            <li><a href="#requirement">CackPhp 3 Requirement</a></li>
+            <li><a href="#Installation">Installation</a></li>
+            <li><a href="#update"><strong>Update</strong></a></li>
+			<li><a href="#mobile_api"><strong>Mobile API</strong></a></li>			
+			<li><a href="#fronted-login">Fronted Login Page</a></li>
+			<li><a href="#fronted">Fronted Member Registration Page</a></li>
+			<li><a href="#admin_view">Admin view</a></li>
+			<li><a href="#staff_view">Staff Member</a></li>
+			<li><a href="#member_view">Member</a></li>
+			<li><a href="#accountant_view">Accountant</a></li>			
+            <li><a href="#FAQ">FAQ : Errors</a></li>
+			 <li><a href="#setting-up-Language">setting up Language</a></li>
+                    </ul>
+        </aside>
+      </div>
+      <div class="col-md-8">
+        <section  id="Introduction">
+          <div id="header" class="row">
+            <div class="col-md-3 logo"> <a href="index.html"><img src="images/logo.png"  id="img-logo" alt="logo"></a> </div>
+            <div class="col-md-8 col-md-offset-1 desc">
+              <h4 class="slight">GYM Master - GYM Management System <sub><small>V19</small></sub></h4>
+              <h5 class="slight"><small> Documented by Mojoomla</a> - at June 03 2021</small></h5>
+            </div>
+          </div>
+          <hr class="vertical-space2">
+          <p align="center"><img src="images/preview-image.png"></p>
+          <h3><strong>A) Introduction</strong></h3>
+          <p>
+			Gym Management System for Cake php  is ideal way to manage complete Gym operation. It has different user roles like Staff Member, Member, accountant and admin user.  
+			</p>
+          <p>This user guide covers all options that this cake php scripts provides. Please read the documentation carefully as it probably contains answers to most of questions that may arise. If you feel some aspect is not covered or have some questions, contact us via e-mail sales@mojoomla.com. We will do our best to answer you in shortest time.</p>
+          <section id="requirement">
+		<h4><strong>CakePHP 3 Requirement</strong></h4>
+		<ol>
+			<li>HTTP Server. For example: Apache. Having mod_rewrite is preferred, but by no means required.</li>
+			<li>PHP 5.5.9 or greater[5.6 Recommended]</li>
+			<li>mbstring PHP extension.</li>
+			<li>intl PHP extension.</li>
+		</ol>
+		<p>Please confirm above requirements to your host for smooth installation process.</p>
+		</section>
+		 
+          <section id="Package">
+           
+		 <section id="Installation">
+		  <h4><strong>1). FTP Upload</strong></h4>
+			<ol>
+              <li>Unzip the "
+                <mark>gym_master.zip</mark>
+                " file</li>
+              <li>Upload the extracted
+                <mark>"gym_master"</mark>
+                 folder into your server.</li>
+              <li>and then open in web browser,you will see installation wizard.</li>
+			  <li>Go to your root database and execute below query.<br>
+			  <strong>NOTE :- set GLOBAL sql_mode=' '</strong></li>
+			  <img src="images/set sql.png" /><br><br>
+            </ol>
+            <h3><strong>B)  Installation:</strong></h3><br><br>
+			
+			<h4><strong>1).Server Requirement</strong></h4><br><br>
+			If Your Server's Intl Extension Is Disable Then You Show This Message.
+			<img src="images/installer/installer0.png" /><br><br>
+			<img src="images/installer/installer1.png" /><br><br>
+
+				<ol>
+					<li><strong>PHP Version : </strong>Check Your PHP Version</li>
+					<li><strong>mbstring extension : </strong>Check Your mbstring Extension</li>
+					<li><strong>intl extension : </strong>Check Your intl Extension</li>
+					
+				</ol><br><br>
+			<h4><strong>2).Database setup</strong></h4>
+			<img src="images/installer/installer2.png" /><br><br>
+
+				<ol>
+					<li><strong>Database Name : </strong>Enter Database name</li>
+					<li><strong>Database User name : </strong>Enter  Database Username</li>
+					<li><strong>Database Password : </strong>Enter  Database Password</li>
+					<li><strong> Host : </strong>Enter Host Name</li>
+				</ol><br><br>
+			<h4><strong>3).System Setting</strong></h4>
+			<img src="images/installer/installer3.png" /><br><br>
+
+           <ol>
+                <li><strong>System Name :</strong>Enter your System name.</li>
+                <li><strong>Country :</strong>Select your Country Name.</li>
+                <li><strong>Select Currency :</strong>Select Currency.</li>
+				<li><strong>Email :</strong>Enter your email Address.</li>
+				<li><strong>Date Format :</strong>Select Date Format.</li>
+				<li><strong>Calander Language :</strong>Select Calander Language.</li>
+			</ol><br><br>
+			<h4><strong>4).Login Details</strong></h4>
+			<img src="images/installer/installer4.png" /><br><br>
+
+			 <ol>
+                <li><strong>Username :</strong>Enter admin username.</li>
+                <li><strong>Password :</strong>Enter admin password.</li>
+               
+			</ol><br><br>
+			
+
+			<h4><strong>5).Finish</strong></h4>
+			<img src="images/installer/installer5.png" /><br><br>
+			<ul>
+                <li>Read the notes and click on install now.</li>				
+			</ul>
+			<img src="images/installer/Installer6.png" /><br><br>
+			<p>Once System installed successfully.You can login into the system with entered username and password.</p>
+			
+			<p>You can reset you password by going to profile page.Click on top right corner menu and click on profile.</p>
+		  <!--  <p></p>
+            <h5><strong>Increasing the WordPress Memory Limit</strong></h5>
+            <ul>
+              <li> Edit your wp-config.php file and enter something like:
+                <pre>define('WP_MEMORY_LIMIT', '96M');</pre>
+                WordPress memory can be different to the server – you need to set this regardless of server memory settings </li>
+              <li> If you have access to your PHP.ini file, change the line in PHP.ini If your line shows 32M try 64M:
+              	<pre>max_execution_time= 120 ; Maximum execution time of each script </pre>
+                <pre>memory_limit = 64M ; Maximum amount of memory a script may consume (64MB)</pre>
+              </li>
+              <li>If you don't have access to PHP.ini try adding this to an .htaccess file:<br>
+                php_value memory_limit 64M</li>
+              <li>If none of the above works then talk to your host.</li>
+            </ul> -->           
+            <hr>
+            </section>
+			<section id="update" style="height: 334px;">
+			<h3><strong>5) Update :</strong></h3>
+			<p><strong><u>No need to follow below steps if you are installing first time.</u></strong></p>
+			<p><strong><u>Migration to Verion 19.0 for already installed gym master application</u></strong></p>
+			<p>Follow the steps to update system</p>
+			<ol>
+				<li>Extract update_v19 folder from gym_mater.zip file</li>
+				<li>Open the extracted <strong>update_v19</strong> folder from the <strong>gym_master.zip</strong> file.</li>
+				<li>Copy src and webroot folders files and replace it in already installed src and webroot folder in gym_master directory.</li>
+				<li><strong>NOTE : PLEASE BACKUP YOUR <u>SRC</u> AND <u>WEBROOT</u> FOLDER BEFORE UPDATING.</strong></li>
+			</ol>			
+			</section>
+			
+			<section id="mobile_api" style="height: 138px;">
+			<h3><strong>Mobile API :</strong></h3>			
+			<ol>
+				<li>Mobile API files are located at <strong>"gym_master/webroot/nghome"</strong> folder</li>
+				<li><strong>NOTE: Do not change directory name or location.Otherwise API will stop working.</strong></li>
+		</ol>			
+			</section>
+			
+			
+			
+			<hr>
+			<section id="fronted-login">
+			<h3><strong>6) Frontend Login Page:</strong></h3>
+			<ol>
+			<section id="login-page-setting">
+			
+			  <p> After completing installation wizard you will see this login page.You can now login with admin username and pass that you have set during installation wizard </p>
+			   <h5><strong><li>Login Page :</li></strong></h5>
+				<!-- <img alt="" src="images/login_page_setting.png"><br><br>   -->         
+			  <!-- <h5><strong><li>Frontend Login Page:</li></strong></h5> -->
+				<img alt="" src="images/login.png"><br><br>           
+			   <p>Now all user can login from this login page. </p>
+			   </ol>
+				 <hr>
+			 
+        </section>
+				
+		</section>
+		<section id="fronted">
+		<section id="fronted-membership">
+			<h3><strong>7)  Member Registration:</strong></h3>
+			<ol>
+			<p>Member Can be register by clicking on member registration link on login page. </p>
+			     <img alt="" src="images/member_registartion.png"><br><br>
+			   <!-- <p>From here if you are existing user then just login and pay membership fees. But if you are new user then select </strong>New User</strong> and register for buy selected membership.</p>
+			   <img alt="" src="images/membership_payment.png"><br><br>
+			   <p>From here you can confirm membership payment from paypal.</p> -->
+			   </ol>
+				 <hr>
+			</section>
+			
+		</section>
+			
+			
+			
+			<section id="admin_view">
+				<section id="admin-dasboard">
+				 <h3><strong>C)  Admin View:</strong></h3>
+				 <p><strong>Dashboard:</strong> Admin side dashboard view.</p>
+				<img alt="Install plugin" src="images/admin/Dashboard.png">
+            <hr>
+			</section>
+			
+          <section id="General-Settings">
+            <h4><strong>1) General Settings</strong></h4>
+            <p>Click on <strong>General Setting</strong> to start setting up the system . You are advised to fill all fields of General settings as these details are used in different section of whole system .You can change these settings as per your requirement.</p>
+            <img alt="" src="images/admin/GeneralSetting.png">
+            <br>
+            <br>
+             <ul>
+              
+            <ol>
+				<h5>System Settings</h5>
+            	<li><strong>Gym Name :</strong> Enter name of gym.</li>
+                <li><strong>Starting Year : </strong>Enter starting year of the gym. </li>
+                <li><strong>Gym Address : </strong>Enter address of the gym.</li>
+                <li><strong>Official Phone No : </strong>Enter official  phone number of the gym.</li>
+                <li><strong>Country : </strong>Enter country of gym Located in.</li>
+                <li><strong>System Language : </strong>Select the language to change the whole system language.</li>
+                <li><strong>Set Language to RTL : </strong>Check this box to enable RTL support.</li>
+                <li><strong>Date Picker Language : </strong>Select datepicker box language.</li>
+                <li><strong>E-mail : </strong>Enter official e-mail address of the gym.</li>
+                <li><strong>Date Format : </strong>Select date format.</li>
+				<li><strong>Calendar Language : </strong>Select Calendar Language.</li>
+				<li><strong>Time Zone : </strong>Select Time Zone.</li>
+                <li><strong>Gym Logo : </strong>Enter gym logo.</li>
+                <li><strong> Cover Image : </strong>Upload gym photo and this will be used for profile background.</li>
+				<h5>Measurement Units</h5>
+				<li><strong>Weight : </strong>Enter weight measurement unit's name.</li>
+				<li><strong>Height : </strong>Enter height measurement unit's name.</li>
+				<li><strong>Chest : </strong>Enter chest measurement unit's name.</li>
+				<li><strong>Waist : </strong>Enter waist measurement unit's name.</li>
+				<li><strong>Thigh : </strong>Enter thigh measurement unit's name.</li>
+				<li><strong>Arms : </strong>Enter arms measurement unit's name.</li>
+				<li><strong>Fat : </strong>Enter fat measurement unit's name.</li>
+				
+				<h5>Member Privacy Setting</h5>
+				<li><strong>Member can view other member's details : </strong>If you want one member to view other members list then enable it.</li>
+				<li><strong>Staff Member can view own trainee member's details : </strong>If you want staff member can see own trainee members list then enable it.</li>
+				
+				<h5>Paypal Setting</h5>
+				<li><strong>Enable Sendbox: </strong>If you want to test paypal payment then it should be enable.</li>
+				<li><strong>Paypal Email Id: </strong>Enter your paypal email id.</li>
+				<li><strong>Select Currency: </strong>From here select your currency.</li>
+				
+				<h5>Membership Alert Message Setting</h5>				
+				<li><strong>Enable Alert Mail : </strong>If you want to send membership alert mail to the members before expiry date.</li>
+				<li><strong>Reminder Before Days : </strong>Enter Number of days remaining to expiry.It will send a email when this days are remaining before expiry.</li>
+				<li><strong>Reminder Message : </strong>Enter reminder message.</li>
+				<li><strong>ShortCodes For Notification Mail Message Content : </strong>You can set your custom expiry alert mail content.Shortcode will be replaced when auto email sent.(Eg.GYM_MEMBERNAME will be replaced with actual member name)</li>
+				<h5>Message Setting</h5>
+				<li><strong>Member can Message To other's : </strong>If you want to enable messaging between users use this.</li>
+				<h5>Header & Footer Text</h5>
+				<li><strong>Left Header Text : </strong>Enter Left Header Text above left menu.</li>
+				<li><strong>Footer Text : </strong>Enter Footer Text.</li>
+            </ol>
+            
+            	 
+             
+             
+                
+            </ul>
+             <hr>
+            </section>
+            
+			<section id="membership">
+            <h4><strong>2)  Membership Type:</strong></h4>	
+            <p>You can add new membership type and manage all types of membership as well as view complete list of all Membership.</p>
+           
+            <img alt="membership" src="images/admin/Membership.png"><br><br>
+			
+			<ol>
+				<h5><strong><li>Add Membership Type:</li></strong></h5> 
+				<p> </p>
+				<img alt="teacher" src="images/admin/add_Membership.png"><br><br>
+				<ul>
+						<li><strong>Membership Name</strong>: Enter new membership name.</li>
+						<li><strong>Membership Category</strong>: Select membership category from the list.</li>
+						<li><strong>Add Or Remove</strong>: If desired membership category is not available in list then click on <strong>Add Or Remove</strong> button. You can add new category from here.</li>
+						<img alt="cetegory" src="images/admin/add-membership-category.png"><br><br>
+						<li><strong>Membership Period</strong>: Enter membership period into total days.</li>
+						<li><strong>Members Limit</strong>: Select limit of members in this membership.</li>
+						
+						
+						<li><strong>Membership Amount </strong>: Enter amount of this membership.</li>
+						<li><strong> Select Class </strong>: Select your Class </li>
+						<li><strong>Installment Plan</strong>: Enter installment amount into first box and period in next box.</br>
+						<strong>Add Or Remove</strong>: If Installment period you want to select is not in the list and if you want to add new period then click on <strong>Add Or Remove</strong> button. You can add new installment period from here.</li>
+						<img alt="period" src="images/admin/installment-period.png"><br><br>
+						
+						<li><strong>Signup Fee</strong>: Enter Signup Fee for membership.</li>
+						<li><strong>Membership Image</strong>: Upload image for this membership.</li>
+						
+					</ul>
+					<h5><strong><li>View Activity:</li></strong></h5> 
+					<p>From here user can manage activities of membership. </p>
+					<img alt="teacher" src="images/admin/view_membership.png"><br><br>
+					</ol>
+					
+					
+            <hr>
+            </section>
+			
+			<section id="membership">
+            <h4><strong>3) Group:</strong></h4>	
+            <p>You can add new Group, manage all Groups and view complete list of all Groups.</p>
+           
+            <img alt="group" src="images/admin/GymGroup.png"><br><br>
+			
+			<ol>
+				<h5><strong><li>Add Group:</li></strong></h5> 
+				<p> </p>
+				<img alt="teacher" src="images/admin/add_GymGroup.png"><br><br>
+				<ul>
+					<li><strong>Group Name</strong>: Enter new Group name.</li>
+						<li><strong>Group Image</strong>: Upload image for this group.</li>
+				</ul>
+				</ol>
+			<hr>
+            </section>
+			
+             <section id="staff_member">
+            <h4><strong>4)  Staff Member:</strong></h4>	
+            <p>You can add new Staff Member, manage all staff member and view complete list of all Staff Members.</p>
+           
+            <img alt="doctor" src="images/admin/StaffMembers.png"><br><br>
+			
+			<ol>
+				<h5><strong><li>Add Staff Member Information:</li></strong></h5> 
+				<p> </p>
+				<img alt="staff-member" src="images/admin/add_StaffMembers.png"><br><br>
+				<ul>
+						<li><strong>Name</strong>: Enter new staff member name.</li>
+						<li><strong>Assign Role</strong>: Select role for new staff member.</li>
+						<li><strong>Add Or Remove</strong>: If desired role is not there in the list and you want to add new role then click on <strong>Add Or Remove</strong> button. you can add new role from here.</li>
+						<img alt="teacher" src="images/admin/add-role-staffmember.png"><br><br>
+						<li><strong>Specialization</strong>: Select specialization of staff member. You can also "multi select" specialization for any staff member.</li>
+						<li><strong>Add Or Remove</strong>: If desired specialization is not in the list and you want to add specialization then click on <strong>Add Or Remove</strong> button. You can add new specialization from here.</li>
+						<img alt="teacher" src="images/admin/add-staff-specialization.png"><br><br>
+						
+						<li><strong>Home Town Address</strong>: Enter home town address of staff member.</li>
+						<li><strong>City</strong>: Enter city name of staff member.</li><li><strong>Mobile Number</strong>: Enter mobile number of staff member.</li>
+						<li><strong>Phone</strong>: Enter phone number of staff member.</li>
+						<li><strong>Email</strong>: Enter email id of staff member. Email ID must be unique.</li>
+						<li><strong>Username</strong>: Enter username to enable staff member login. Username must be unique. </li>
+						<li><strong>Password</strong>: Enter password of staff member for login.</li>
+						<li><strong>Image</strong>: Upload profile image of staff member.</li>
+						
+						
+					</ul>
+					</ol>
+					
+					
+            <hr>
+            </section>
+            
+			<section id="class-schedule">
+            <h4><strong>5)  Class-Schedule:</strong></h4>	
+            <p>You can add new class-schedule and manage all class-schedule as well as view complete list of all class-schedules.</p>
+           
+            <img alt="class-list" src="images/admin/ClassSchedule.png"><br><br>
+			
+			<ol>
+				<h5><strong><li id="add_class">Add Class:</li></strong></h5> 
+				<p> </p>
+				<img alt="class" src="images/admin/add_ClassSchedule.png"><br><br>
+				<ul>
+						<li><strong>Class Name</strong>: Enter new class name.</li>
+						<li><strong>Select Staff Member</strong>: Select Staff Member for this class.</li>
+						<li><strong>Select Assistant Staff Member</strong>: Select Assistant Staff Member for this class.</li>
+						<li><strong>Location </strong>: here you can add event's location.</li>
+						<li><strong>Select Day</strong>: Select duration of class. Here you can also select multiple days to this class.</li>
+						<li><strong>Start Time</strong>: Select start time of this class.</li>
+						<li><strong>End Time</strong>: Select end time of this class.</li>
+						
+					</ul>
+				<h5><strong><li id="Schedule_List">Schedule List:</li></strong></h5> 
+				<p> </p>
+				<img alt="class" src="images/admin/schedule_list.png"><br><br>
+			</ol>
+					
+					
+            <hr>
+            </section>
+
+			
+			
+			 <section id="member">
+            <h4><strong>6) Member:</strong></h4>
+            <p>You can manage all information about Member.</p>
+            
+            <img alt="patient " src="images/admin/gymMember2.png">
+            <br>
+            <br> 
+			<ol>
+				<h5><strong><li>Add Member Information:</li></strong></h5> 
+				<p> </p>
+            
+            <img alt="add-patient " src="images/admin/add_member.png"><br><br>
+					<ul>
+						<li><strong>Member Id</strong>: Here member id will be automatically generated for each new member. So that you do not need to enter any value here.</li>
+						<li><strong>Name</strong>: Enter new member name.</li>
+						<li><strong>Gender</strong>: Select Gender For member.</li>
+						<li><strong>Date Of Birth</strong>: Enter date of birth for member.</li>						
+						<li><strong>Group</strong>: Select group for member. You can also select multiple groups for one member.</li>
+						<li><strong>Home Town Address</strong>: Enter home town address of member.</li>
+						<li><strong>City</strong>: Enter city name of member.</li>	
+						<li><strong>State</strong>: Enter state name of member.</li>	
+						<li><strong>Zipcode</strong>: Enter zipcode  of member.</li>	
+						<li><strong>Mobile Number</strong>: Enter mobile number of member.</li>
+						<li><strong>Phone</strong>: Enter Phone number of member.</li>
+						<li><strong>Email</strong>: Enter email id of member. Email ID must be unique.</li>
+						<li><strong>Weight</strong>: Enter Weight Measurement of member.</li>
+						<li><strong>Height</strong>: Enter Height Measurement of member.</li>
+						<li><strong>Chest</strong>: Enter Chest Measurement of member.</li>
+						<li><strong>Waist</strong>: Enter Waist Measurement of member.</li>
+						<li><strong>Thigh</strong>: Enter Thigh Measurement of member.</li>
+						<li><strong>Arms</strong>: Enter Arms Measurement of member.</li>
+						<li><strong>Username</strong>: Enter username for member login. Username must be unique. </li>
+						<li><strong>Password</strong>: Enter password for member login.</li>
+						<li><strong>Image</strong>: Upload profile image of member.</li>
+						<li><strong>Select Staff Member</strong>: Select staff member to instruct to this user.</li>
+						<li><strong>Interested Area</strong>: Select interested area of member.</li>
+						<li><strong>Source</strong>: Select source which through you join gym.</li>
+						<li><strong>Referred By</strong>: Select referring staff member</li>
+						<li><strong>Inquiry Date</strong>: Enter the inquiry date of member.</li>
+						<li><strong>Trial End Date</strong>: Enter the trial end date for member.</li>
+						<li><strong>Membership</strong>: Select membership type</li>
+						<li><strong>Class</strong>: Select class for member.</li>
+						<li><strong>Membership Status</strong>: Select membership status.</li>
+						<!-- <li><strong>Auto Renew</strong>: Select the oetion of auto renue for renue selected membership.</li> -->
+						<li><strong>Membership Valid From</strong>: Enter the begin date; End date will be applied automatically depending on membership period.</li>
+						
+						<li><strong>First Payment Date</strong>: Enter the first payment date of member.</li>
+						
+					</ul>
+			
+            <br> 
+			<h5><strong><li>View:</li></strong></h5> 
+              <p>Admin can view detail of particular member by clicking on view detail button. This will open up details. From here admin can also view progress reports of member.</p>
+			<img alt="view detail" src="images/admin/view_member.png">
+             <br>
+            <br> 
+            <h5><strong><li>Attendance:</li></strong></h5> 
+              <p>Display Attendance of particular member.</p>
+            
+            <img alt="view parent" src="images/admin/view-attendance1.png">
+           
+			</ol>
+			<hr>
+            </section>
+			 
+			<section id="activity">
+            <h4><strong>7)  Activity List:</strong></h4>	
+            <p>You can add new activity, manage all activities and view complete list of all activities.</p>
+           
+            <img alt="activity" src="images/admin/activity_list.png"><br><br>
+			
+			<ol>
+				<h5><strong><li id="add_activity">Add Activity:</li></strong></h5> 
+				<p> </p>
+				<img alt="teacher" src="images/admin/add_activity.png"><br><br>
+				<ul>
+						<li><strong>Activity Category</strong>: Select Activity Category from the list.</li>
+						<li><strong>Add Or Remove</strong>: If desired activity category is not in the list and you want to add category then click on <strong>Add Or Remove</strong> button. You can add new category from here.</li>
+							<img alt="add remove category" src="images/admin/add_remove_category.png"><br><br>
+						<li><strong>Activity Title</strong>: Enter new activity title.</li>
+						<li><strong>Assign to Staff Member</strong>: Select staff member for this activity. </li>
+						<li><strong>Membership</strong>: Select membership in which you want to add this activity. </li>
+						
+					</ul>
+					</ol>
+					
+					
+            <hr>
+            </section> 
+			 
+			 <section id="assign-workouts">
+            <h4><strong>8)  Assign Workouts:</strong></h4>	
+            <p>You can assign workout to member, manage all workouts and view complete list of all assigned workouts.</p>
+           
+            <img alt="assignworkouts" src="images/admin/GymAssignWorkout.png"><br><br>
+			
+			<ol>
+				<h5><strong><li id="assign_workout">Assign Workouts:</li></strong></h5> 
+				<p> </p>
+				<img alt="teacher" src="images/admin/assign_workout.png"><br><br>
+				<ul>
+						<li><strong>Member</strong>: Select member to assign workout schedule.</li>
+						<li><strong>Level</strong>: Select level of member in gym.</li>
+						<li><strong>Add Or Remove</strong>: If desired level is not in list and you want to add level then click on <strong>Add Or Remove</strong> button. You can add new level from here.</li>
+						<img alt="add remove assign level" src="images/admin/add_remove_assign.png"><br><br>
+						<li><strong>Description</strong>: Enter Description of this workout.</li>
+						<li><strong>Start Date</strong>: Enter start date for this workout. </li>
+						<li><strong>End Date</strong>: Enter end date for this workout.</li>
+						<li><strong>Step 1</strong>:Select days for which you want to assign workout. Selected start date and end date for this workout.</li>
+						<li><strong>Step 2</strong>: Select the activity along with set and reps as shown<br>
+							* <strong>Sets</strong>: Enter number of sets for this activity.<br>
+							* <strong>Reps</strong>: Enter number of reps for this activity.<br>
+							* <strong>KG</strong>: Enter weight kg for this activity.<br>
+							* <strong>Rest Time </strong>: Enter appropriate rest time <br>
+						For all the activities repeat step 2.</li>
+						<li><strong>Step 3</strong>: Once you are done adding activity set & reps, click on <strong> step-1 add workout</strong> button to add this workout.</li>
+						<li><strong>Step 4</strong>: Review the workout details and you must save this workout by clicking on <strong>Save Workout</strong> button.</li>
+					</ul>
+				<h5><strong><li id="view_workout">View Workouts:</li></strong></h5> 
+				<p> </p>
+				<img alt="view-workout" src="images/admin/View_assignworkoutlog.png"><br><br>		
+					
+				</ol>
+					
+					
+            <hr>
+            </section> 
+			 
+			<section id="daily-workouts">
+            <h4><strong>9)  Daily Workouts:</strong></h4>	
+            <p>You can log "completed workouts", manage all assigned workouts and  view complete list of all "member workouts".</p>
+            <img alt="assignworkouts" src="images/admin/daily_workout.png"><br><br>
+			<ol>
+				<h5><strong><li>Add Workout:</li></strong></h5> 
+				<p> </p>
+				<img alt="workouts" src="images/admin/add-daily-workout.png"><br><br>
+				<ul>
+					<li><strong>Member</strong>: Admin can log completed workouts on behalf of members.</li>
+					<li><strong>Record Date</strong>: Enter Date of completed workout for selected user. Based on the date you choose, workout schedule will appear automatically</li>
+					<li><strong>Workout</strong>: Enter assigned workout records.</li>
+					<li><strong>Note</strong>: Enter extra notes if you want to</li>
+					
+				
+				</ul>
+				
+				<h5><strong><li id="add_measurement">Add Measurement:</li></strong></h5> 
+				<p> </p>
+				<img alt="measurement" src="images/admin/add_measurement.png"><br><br>
+				<ul>
+					<li><strong>Member</strong>: Select member to log measurement record.</li>
+					<li><strong>Measurement Entity</strong>: Select what you are measuring</li>
+						<li><strong>Result </strong>: Enter measurement for selected member.</li>
+					<li><strong>Record Date</strong>: Enter measurement taken date.</li>
+					
+				</ul>
+				<h5><strong><li>View Workout:</li></strong></h5> 
+				<p>It Shows completed member workouts. </p>
+				<img alt="view-workout" src="images/admin/view_workout.png"><br><br>
+				<h5><strong><li id="view_measurement">View Measurement:</li></strong></h5> 
+				<p>Shows member Measurement recors. You can also <strong>Edit/Delete</strong> that particular record. </p>
+				<img alt="measurement" src="images/admin/view_measurement.png"><br><br>
+								</ol>
+				
+            <hr>
+            </section> 
+			 
+			 <section id="product">
+            <h4><strong>10) Product:</strong></h4>	
+            <p>You can add new product, manage all products and view complete list of all products.</p>
+           
+            <img alt="activity" src="images/admin/product_list.png"><br><br>
+			
+			<ol>
+				<h5><strong><li id="add_product">Add Product:</li></strong></h5> 
+				<p> </p>
+				<img alt="teacher" src="images/admin/add_product.png"><br><br>
+					<ul>
+						<li><strong>Product Name</strong>: Enter the product name.</li>
+						<li><strong>Product Price</strong>: Enter Product price.</li>
+						<li><strong>Product Quantity</strong>: Enter Product quantity.</li>
+					</ul>
+					</ol>
+			<hr>
+            </section> 
+			 
+			 <section id="store">
+            <h4><strong>11) Store:</strong></h4>	
+            <p>You can sell product, manage all products and view complete list of sold products.</p>
+           
+            <img alt="store" src="images/admin/sell_recordlist.png"><br><br>
+			
+			<ol>
+				<h5><strong><li id="sell_product">Sell Product:</li></strong></h5> 
+				<p> </p>
+				<img alt="teacher" src="images/admin/sell_product.png"><br><br>
+					<ul>
+						<li><strong>Member</strong>: Select purchasing member</li>
+						<li><strong>Date</strong>: Enter sales date</li>
+						<li><strong>Product</strong>: Select Product</li>
+						<li><strong>Product Quantity</strong>: Enter Product quantity.</li>
+					</ul>
+				</ol>
+			<hr>
+            </section> 
+			 
+			 <section id="nutrition">
+            <h4><strong>12) Nutrition Schedule:</strong></h4>	
+            <p>You can view nutrition Schedule, manage all Schedules and view complete list of all Nutrition Schedules.</p>
+           
+            <img alt="nutrition" src="images/admin/nutrition_list.png"><br><br>
+			
+			<ol>
+				<h5><strong><li>Add Nutrition Schedule:</li></strong></h5> 
+				<p> </p>
+				<img alt="teacher" src="images/admin/add_nutrition.png"><br><br>
+					<ul>
+						<li><strong>Member</strong>: Select member to assign this nutrition schedule.</li>
+						<li><strong>Start Date</strong>: Enter start date for this nutrition schedule. </li>
+						<li><strong>End Date</strong>: Enter end date for this nutrition schedule.</li>
+						<li><strong>Step 1</strong>:Select weekdays for the schedule</li>
+						<li><strong>Step 2</strong>: After slecting weekdays you must select the time available in the rightside box. Repeat step 2 as per your choice.</li>
+						<li><strong>Step 3</strong>: After setting up nutrition taking time click on <strong> step-1 add Nutrition</strong> button to review this nutrition Schedule.</li>
+						<li><strong>Step 4</strong>: If you are happy with schedule, save this nutrition schedule. Click on <strong>Save</strong> button.</li>
+					</ul>
+				</ol>
+			<hr>
+            </section> 
+			 
+			<section id="reservation">
+            <h4><strong>13) Event:</strong></h4>	
+            <p>You can event place, manage all event and view complete list of all events.</p>
+           
+            <img alt="event" src="images/admin/reservation_list.png"><br><br>
+			
+			<ol>
+				<h5><strong><li id="add_reservation">Add Event:</li></strong></h5> 
+				<p> </p>
+				<img alt="teacher" src="images/admin/add_reservation.png"><br><br>
+					<ul>
+						<li><strong>Event Name</strong>: Enter event name for the events.</li>
+						<li><strong>Event Date</strong>: Enter date of event.</li>
+						<li><strong>Event Place</strong>: Select place for event.</li>
+						<li><strong>Add Or Remove</strong>: If desired event place is not in list, you click on <strong>Add Or Remove</strong> button. you can add new place from here.</li>
+						<img alt="teacher" src="images/admin/add_reservation_place.png"><br><br>
+						<li><strong>Start Time</strong>: Select event start time.</li>
+						<li><strong>End Time</strong>: Select event completion time.</li>
+					</ul>
+				</ol>
+			<hr>
+            </section>
+			 
+			<section id="accountant">
+            <h4><strong>14) Accountant:</strong></h4>	
+            <p>You can add accountant, manage all accountants and view complete list of all accountants.</p>
+           
+            <img alt="accountant" src="images/admin/accountant_list.png"><br><br>
+			
+			<ol>
+				<h5><strong><li>Add Accountant:</li></strong></h5> 
+				<p> </p>
+				<img alt="teacher" src="images/admin/add_accountant.png"><br><br>
+					<ul>
+						<li><strong>Name</strong>: Enter new accountant name.</li>
+						<li><strong>Gender</strong>: Select gender of accountant.</li>
+						<li><strong>Birth Date</strong>: Enter birth date of accountant.</li>
+						<li><strong>Home Town Address</strong>: Enter home town address of accountant.</li>
+						<li><strong>City</strong>: Enter city name of accountant.</li><li><strong>Mobile Number</strong>: Enter mobile number of accountant.</li>
+						<li><strong>Phone</strong>: Enter phone number of accountant.</li>
+						<li><strong>Email</strong>: Enter email id of accountant. Email ID must be unique.</li>
+						<li><strong>Username</strong>: Enter username to enable accountant login. Username must be unique. </li>
+						<li><strong>Password</strong>: Enter password for login.</li>
+						<li><strong>Image</strong>: Upload profile image of accountant.</li>
+						
+					</ul>
+				</ol>
+			<hr>
+            </section>
+			 <section id="payment">
+            <h4><strong>15) Payment : </strong></h4>
+			<!-- <h5><strong> 1) Membership Payment </strong> </h5> -->
+			<img alt="Membership payment list" src="images/admin/membership_payment_list.png"><br><br>
+            <p>Here list out all member's free payment and you can also pay and view invoice.</p>
+			<ul>
+				<li><strong>Pay</strong>: admin can also pay  fees. For that just click on Pay Button</li>
+				<img alt="display content of Fees" src="images/admin/payment_form.png"><br><br>
+				<ol>	
+					<li><strong>Paid Amount</strong>: Enter fees amount.</li>
+					<li><strong>Payment By</strong>: Select payment method.</li>
+				</ol>
+				<li><strong>View</strong>: admin can also view invoice of fees payment. For that just click on View Button.</li>
+				<img alt="display content of Fees" src="images/admin/view_payment_invoice.png"><br><br>
+			</ul>
+            <h5><strong> 2) Generate Invoice</strong> </h5>
+            <img alt="display content of invoice" src="images/admin/add_membership_payment.png"><br><br>
+            <ul>
+				<li><strong>Select Member</strong>: Select member.</li>
+				<li><strong>Select Membership</strong>: Select membership.</li>
+				<li><strong>Amount</strong>: Amount will appear automatically for selected membership.</li>
+				<li><strong>Total Membership Valid From</strong>: Enter membership period.</li>
+				
+			</ul>
+			<hr>
+			</section>
+			 <section id="payment">
+            <h4><strong>16)  Payment:</strong></h4>
+            <!--<p>You can add a Payment and view complete list of all Payment.</p>
+			<img alt="Diagnosis Report" src="images/screenshot/payment_list.png"><br><br>
+            <ol>
+			<h5><strong><li>Add Payment:</li></strong></h5>
+            <img alt="Diagnosis Report" src="images/screenshot/add_payment.png"><br><br>
+					<p>Must be fill all required fields in add Payment form for add new Payment. </p>
+					<ul>
+						<li><strong>Member</strong>: Select member for payment.</li>
+						<li><strong>Title</strong>: Enter payment title.</li>
+						<li><strong>Due Date</strong>: Enter due date of payment.</li>
+						<li><strong>Discount Amount</strong>: Enter discount amount of payment.</li>
+						<li><strong>Total Amount</strong>: Enter total amount of payment.</li>	
+						<li><strong>Status</strong>: select status of payment method.</li>	
+						<li><strong>Description</strong>: Enter description of payment.</li>	
+					</ul></ol>
+			-->
+			<h5><strong><li>Income List:</li></strong></h5>
+			 <p>You can add Income and view complete list of all Income.</p>
+			<img alt="Diagnosis Report" src="images/admin/income_list.png"><br><br>
+            <ol>
+			<h5><strong><li>Add Income:</li></strong></h5>
+            <img alt="Diagnosis Report" src="images/admin/add_income.png"><br><br>
+					<p>Must fill all required fields in "add Income form" to add Income. </p>
+					<ul>
+						<li><strong>Member</strong>: Select member for income.</li>
+						<li><strong>Income label</strong>: Enter income label for income.</li>
+						<li><strong>Status</strong>: select status of payment</li>	
+						<li><strong>Date</strong>: Enter date of payment receipt.</li>	
+						<li><strong>Income Entry</strong>: Enter details of payment.</li>
+						<li><strong>Add Income Entry</strong>: If you want to add another row click on <strong>Add Income Entry</strong> button.</li>
+						</li>	
+					</ul></ol>
+			<h5><strong><li>Expense List:</li></strong></h5>
+			 <p>You can add a Expense and view complete list of all Expense.</p>
+			<img alt="Expense" src="images/admin/Expense_list.png"><br><br>
+            <ol>
+			<h5><strong><li>Add Expense:</li></strong></h5>
+            <img alt="Expense" src="images/admin/add_expense.png"><br><br>
+				<p>Must complete all required fields.</p>
+					<ul>
+						<li><strong>Supplier Name</strong>: Select Supplier Name for expense.</li>
+						<li><strong>Status</strong>: Select status of expense.</li>	
+						<li><strong>Date</strong>: Enter date of expense.</li>	
+						<li><strong>Expense Entry</strong>: Enter Expense details.
+						<li><strong>Add Expense Entry</strong>: If you want to add another row click on <strong>Add Expense Entry</strong> button.</li>
+						</li>	
+					</ul>
+						</ol>
+					<h5><strong><li>View Invoice:</li></strong></h5>
+					<p>You can also print invoice. For that just click on view invoice link of list invoice and pop-up will open then click on <strong>Print</strong> button from pop-up.</p>
+					<img alt="print)invoice" src="images/admin/view_payment.png"><br><br>
+				
+				
+					<hr>
+			</section>
+			 
+			<section id="Message">
+            <h4><strong>17)  Message/Inbox:</strong></h4>
+            <p>You can compose a new Message and view list of all Messages.</p>
+			
+            <ol>
+			<h5><strong><li id="compose">Compose:</li></strong></h5>
+            <img alt="Events" src="images/admin/compose_mail.png"><br><br>
+					<p>Must fill all required fields in Compose message. </p>
+					<ul>
+						<li><strong>Message To</strong>: Choose recipient</li>
+						<li><strong>Subject</strong>: Enter Subject of message.</li>
+						<li><strong>Class</strong>: Select Class</li>
+						<li><strong>Message  Comment</strong>: Enter Message Description.</li>
+					</ul>
+				<h5><strong><li id="sent">Sent:</li></strong></h5>
+            <p>view list of all sent Messages.</p>
+			<img alt="Events" src="images/admin/sent_itemlist.png"><br><br>
+					</ol>
+					<hr>
+			</section>
+			 
+			 <section id="mail-chimp">
+            <h4><strong>18)  Mailchimp Newsletter:</strong></h4>
+            <p>Setup mailchimp from here by entering mailchimp key on this setting page.</p>
+			<img alt="mailchimp" src="images/admin/mail_chimpsetting.png"><br><br>
+            <ol>
+			<h5><strong><li id="sync_mail">Sync Mail:</li></strong></h5>
+            <img alt="Events" src="images/admin/mailchim-sync.png"><br><br>
+					<ul>
+						<li><strong>Class List</strong>: select all the classes you want to send newsletter to.</li>
+						<li><strong>Mailing list</strong>: You can also Select mailing list</li>
+					</ul>
+			<h5><strong><li id="campaign">Campaign:</li></strong></h5>
+            <img alt="Events" src="images/admin/mail_chimp_compain.png"><br><br>
+					<ul>
+						<li><strong>MailChimp list</strong>: Select mailchimp list to send newsletter.</li>
+						<li><strong>Campaign list</strong>: You can also Select Campaign.</li>
+					</ul>
+			</ol>
+					<hr>
+			</section>
+			 
+			 <section id="Notice">
+            <h4><strong>19) Notice:</strong></h4>
+            <p>Here You can see and manage list of notices for Staff, Gym Members and all. We have provided date range in notice segment, so this can also be used on event calendar</p>
+            
+            <img alt="display content of the notice" src="images/admin/notice_list.png">
+            <ol>
+            <h5><strong><li> Add Notice:</li></strong></h5> 
+            <img alt="display " src="images/admin/add_notice.png"><br><br>
+            <ul>
+				<li><strong>Notice Title</strong>: Enter title for notice.</li>
+				<li><strong>Notice For</strong>: Select Intended audience for notice like General(All), members, staff-members or accountant.</li>
+				<li><strong>Class</strong>: Select Intended audience for notice like particular class members.</li>
+				<li><strong>Notice Start Date</strong>: Enter start Date for notice.</li>
+				<li><strong>Notice End date</strong>: Enter end Date for notice.</li>
+				<li><strong>Notice Comment</strong>: Enter comments for this notice.</li>
+				</ul>
+			</ol>
+			<hr>
+            </section>
+			
+			<section id="Report">
+			<h4><strong>20) Report:</strong></h4>
+            <ol>
+			<h5><strong><li> Membership Report:</li></strong></h5>
+            <p>You can view Membership Report.</p>
+			<img alt="membership" src="images/admin/member_ship_report.png"><br><br>
+			
+			
+			
+			<h5><strong><li> Attendance Report:</li></strong></h5>
+         
+            <p>You can view attendance Report by selecting time period.</p>
+			<p>Must fill both required fields to view this report. </p>
+					<ul>
+						<li><strong>Start Date</strong>: Select start date.</li>
+						<li><strong>End Date</strong>: Select End date.</li>
+					</ul>
+			<img alt="attendance-report" src="images/admin/member_attendance_report.png"><br><br>
+			
+			<h5><strong><li> Membership Status Report:</li></strong></h5>
+          
+            <p>You can view Membership Status Report.</p>
+			<img alt="report" src="images/admin/member_ship_status_report.png"><br><br>
+			
+			<h5><strong><li> Payment Report:</li></strong></h5>
+            <p>You can view payment Report of gym.</p>
+			<img alt="payment-report" src="images/admin/payment_report1.png"><br><br>		
+			<h5><strong><li>Members Monthly Workout Report:</li></strong></h5>
+            <p>You can view Monthly Workout Report of gym.</p>
+			<img alt="monthly-report" src="images/admin/monthly_report.png"><br><br>		
+			
+			</ol>
+			<hr>
+			</section>
+			<section id="access_rights">
+            <h4><strong>21) Access Rights:</strong></h4>
+            <p> Admin can set access rights from here. So that you can easily set access rights to each user role.</p>
+            <img alt="user rights content" src="images/admin/access-rights.png"><br><br>
+            		
+			
+			<hr>
+            </section>
+			
+		</section>
+          
+         <section id="staff_view">
+			<h3><strong>D) Staff Member view:</strong></h3>
+			
+			<section id="staff-dashboard">
+            
+            <p>Click on <strong>Dashboard</strong> staff member view.</p> 
+            <img alt="" src="images/staff_member/staffDashboard.png"><br><br>           
+           
+             <hr>
+        </section>
+		<section id="staff-list">
+            <h4><strong>1) Staff Member List:</strong></h4>
+            <p>Click on <strong>Staff Member</strong> to view complete list of all staff members.</p>
+            <img alt="" src="images/staff_member/staff_member_list.png"><br><br>           
+			<p>Here staff member can see list of all staff members in gym.</p><br>
+			<hr>
+        </section>
+		<section id="membership-list">
+            <h4><strong>2) Membership List:</strong></h4>
+            <p>Click on <strong>Membership Type</strong> to view complete list all Membership Types in gym.</p>
+            <img alt="" src="images/staff_member/membership_list.png"><br><br>           
+			<p>Here staff member can see list of membership types. Staff member can also manage membership types.</p><br>
+			<hr>
+        </section>
+		<section id="group-list">
+		 <h4><strong>3) Group :</strong></h4>
+		 <p>Here you can also create new group and staff member can also manage all groups.</p>
+		 
+			<h5><strong><li>Group List:</li></strong></h5>
+            <p>Click on <strong>Group</strong> to view complete list all Groups in gym.</p>
+            <img alt="" src="images/staff_member/group_list.png"><br><br>  
+			<p>Here staff member can see list of groups. Staff member can also manage group.</p><br>
+			<h5><strong><li>View:</li></strong></h5>
+			 <p>Shows group member list</p>
+			   <img alt="" src="images/staff_member/view-group-members.png"><br><br> 
+			<p>Here staff member can view all groups in list.</p><br>
+			<hr>
+        </section>
+			<section id="Member-list">
+            <h4><strong>4) Member:</strong></h4>
+            <p>Click on <strong>Member</strong> to view Member list.</p> 
+            <img alt="member list" src="images/staff_member/member_list.png"><br><br>           
+			<p>To view member detail click on <strong>View</strong> button. </p>
+			<h5><strong><li id="view_detail">View Detail:</li></strong></h5> 
+              <p>Staff Member can view detail of particular gym member by clicking on view button.</p>
+			<img alt="view detail" src="images/staff_member/view_member.png">
+             <br>
+            <br> 
+			<h5><strong><li id="view_detail">View Attendance:</li></strong></h5> 
+					<p>Staff member can also view attendance of particular member by clicking on<strong> View Attendance</strong> button.</p>
+			<img alt="view attendence" src="images/staff_member/view-attendence.png">
+				<br>
+			<br> 
+            <hr>
+        </section>
+		<section id="activity">
+            <h4><strong>5) Activity:</strong></h4>
+            <p>Click on <strong>Activity</strong> to view activity list.</p> 
+            <img alt="" src="images/staff_member/activity_list.png"><br><br>           
+			<p>Here Staff member can also manage activity. </p>
+			<h5><strong><li id="view_detail">Add activity:</li></strong></h5> 
+			<p>Sraff member can also add new activity. To add activity click on <strong><a href="#add_activity">Add Activity</a></strong></p>
+			<hr>
+        </section>
+		<section id="Class-schedule">
+            <h4><strong>6) Class Schedule:</strong></h4>
+            <p>Click on <strong>Class Schedule</strong> to view Class list of gym.</p> 
+            <img alt="" src="images/staff_member/class_schedule.png"><br><br>
+				<p>Here Staff member can see list of all class and also manage class schedules.</p>
+				<p>To add new class Schedule just click on <a href="#add_class">Add Class</a> Tab. Then same like that form will be open for add class schedule.</p>
+				<p>To view class Schedule just click on <a href="#Schedule_List">Schedule List</a> Tab.</p>
+			<hr>
+        </section>
+		<section id="attendence">
+            <h4><strong>7) Attendence</strong></h4>
+            <p>Click on <strong>Attendence</strong> to take and view attendence of member of selected class.</p> 
+            <img alt="" src="images/staff_member/take_attendance.png"><br><br> 
+			<hr>
+        </section>
+		<section id="assign-workouts">
+            <h4><strong>8) Assign Workouts:</strong></h4>
+            <p>Click on <strong>Assign Workouts</strong> to view and assign workout to list of members.</p>
+            <img alt="" src="images/staff_member/assign_workout_log.png"><br><br>
+				<p>Here Staff member can see Workout Log. Staff member can also assign workout to member by Click on<a href="#assign_workout"> Assign workout</a> Tab.</p>
+				<p>Here Staff member can see Workout. Staff member can also view perticular member's assigned workout by Click on<a href="#view_workout"> View workout</a> button.</p>
+				
+			<hr>
+        </section>
+		<section id="daily-workout">
+            <h4><strong>9) Daily Workouts:</strong></h4>
+            <p>Click on <strong>Workouts</strong> To view members list. staff member can also manage daily workouts. To add new workout of member click on <strong>Add Workout</strong> Tab.</p> 
+            <img alt="" src="images/staff_member/add_daily_workout.png"><br><br> 
+			<h4><strong>1) Add Workout</strong></h4>
+			<p>First Select Member</p>
+			<p>Then select date in which you want to add workout data.Workout assigned date will be marked as a green color.</p>
+			<p>You can also assign workout from here by selecting un-assigned date and you can select Level,Add activity and Note and save.</p>
+			<img alt="" src="images/staff_member/new_screen.png"><br><br>  
+			<p>Here staff member can see completed workouts of particular member.</p>
+			 <img alt="" src="images/staff_member/view_workout.png"><br><br> 
+			 <p>Here staff member can also add measurement of member workouts result. Add measurement click <a href="#add_measurement">Add Measurement</a> Tab.</p>
+			 <p>Staff member can also view particular member's measurement result by Click on<a href="#view_measurement"> View Measurement</a> button.</p>
+			<hr>
+        </section>
+		<section id="Accountant">
+            <h4><strong>10) Accountant:</strong></h4>
+            <p>Click on <strong>Accountant</strong> To view Accountant list of gym. </p> 
+            <img alt="" src="images/staff_member/accountant_list.png"><br><br>  
+				<p>Here Staff member can see just list of all Staff Member in gym.</p>
+			<hr>
+        </section>
+		<section id="product">
+            <h4><strong>11) Product:</strong></h4>
+            <p>Click on <strong>Product	</strong> To view product list.</p> 
+            <img alt="" src="images/staff_member/product_list.png"><br><br> 
+			<p>Here staff member can also add new product To that just click on <a href="#add_product"> Add Product</a> Tab.</p>
+				 
+			<hr>
+        </section>
+		<section id="store">
+            <h4><strong>12) Store:</strong></h4>
+            <p>Click on <strong>store</strong> To view sells record list.</p> 
+            <img alt="" src="images/staff_member/sell_product.png"><br><br> 
+			<p>Here staff member can also sell product to member for that just click on <a href="#sell_product">Sell Product</a> Tab.</p>
+			<hr>
+        </section>
+		<section id="news-letter">
+            <h4><strong>13) Newsletter:</strong></h4>
+            <p>Click on <strong>News Letter</strong> To send newsletter to member.</p> 
+            <img alt="" src="images/staff_member/news_letter.png"><br><br> 
+			<p>Here staff member can send newsletter to many members at ones. To syncronise new member list with mailchimp list click on <a href="#sync_mail">Sync Mail</a> Tab.</p>
+			<p>To select campaign which you want to send click <a href="#campaign">Campaign</a></p> 
+			<hr>
+        </section>
+		
+		<section id="message">
+            <h4><strong>14) Message:</strong></h4>
+            <p>Click on <strong>message</strong> To view all your message in inbox.</p> 
+            <img alt="" src="images/staff_member/message_inbox.png"><br><br> 
+			<p>Here staff member can also send message to the members; for that just click on<a href="#compose"> Compose</a> button.</p>
+			<p>Staff member can also see sent messages; for that just click on <a href="#sent">Sent</a> button.</p>
+			<hr>
+        </section>
+		<section id="notice">
+            <h4><strong>15) Notice:</strong></h4>
+            <p>Click on <strong>Notice</strong> To view notice list.</p> 
+            <img alt="" src="images/staff_member/notice_list.png"><br><br> 
+				<br>
+				<br>
+			<hr>
+        </section>
+		<section id="nutrition schedule">
+            <h4><strong>16) Nutrition Schedule:</strong></h4>
+            <p>Click on <strong>Nutrition Schedule</strong> To view nutrition schedule list of all members. </p>
+            <img alt="" src="images/staff_member/nutrition_memberlist.png"><br><br> 
+			<p>Here staff member can also view the particular member's nutrition schedule by clicking on <strong>View Nutrition</strong> button.</p>
+			<h5><strong><li>View Nutrition :</li></strong></h5>
+				<img alt="" src="images/staff_member/view_nutrition.png"><br><br> 
+			<hr>
+        </section>
+		<section id="reservation">
+            <h4><strong>17) Event:</strong></h4>
+            <p>Click on <strong>Event</strong> To view list of all event.</p> 
+            <img alt="" src="images/staff_member/reservation_list.png"> <br><br>          
+			<p>Here staff member can also add new event; for that just click on <a href="#add_reservation">Add event</a> Tab.</p>
+
+             <hr>
+        </section>
+		
+		<section id="staff-profilepage">
+            <h4><strong>18) Account:</strong></h4>
+            <p>Click on <strong>Account</strong> To view own profile page.</p> 
+            <img alt="" src="images/staff_member/member_profile.png"><br><br> <p>Here staff member can also edit own profile. </p>
+             <hr>
+        </section>
+		</section>
+
+		 
+		
+		 <section id="member_view">
+			<h3><strong>E)  Member View:</strong></h3>
+			<section id="staff-dashboard">
+            <p>Click on <strong>Dashboard</strong> to view member side dashboard.</p> 
+            <img alt="" src="images/member/member_dashboard.png"><br><br>           
+           <hr>
+        </section>
+		<section id="staff-list">
+            <h4><strong>1) Staff Member List:</strong></h4>
+            <p>Click on <strong>Staff Member</strong> to view complete list of all staff members in gym.</p>
+            <img alt="" src="images/member/staff_memberlist.png"><br><br>   <p>Here member can see list of staff members in gym.</p><br>
+			<hr>
+        </section>
+		<section id="membership-list">
+            <h4><strong>2) Membership Type:</strong></h4>
+            <p>Click on <strong>Membership Type</strong> to view complete list of all Membership Types in gym.</p>
+            <img alt="" src="images/member/membershiplist.png"><br><br>      <p>Here member can see list of membership types.</p><br>
+			<hr>
+        </section>
+		<section id="group-list">
+		 <h4><strong>3) Group :</strong></h4>
+		 <p>Here member can view all groups in list.</p>
+		 
+			<h5><strong><li>Group List:</li></strong></h5>
+            <p>Click on <strong>Group</strong> to view complete list of all Groups in gym.</p>
+            <img alt="" src="images/member/group_list.png"><br><br>           
+			
+			<h5><strong><li>View:</li></strong></h5>
+			 <p>Click on <strong>View</strong> for member list</p>
+			   <img alt="" src="images/member/view-group-members.png"><br><br> 
+			 <p>Here member can view all groups in list.</p>
+			<hr>
+        </section>
+			<section id="Member-list">
+            <h4><strong>4) Member:</strong></h4>
+            <p>Click on <strong>Member</strong> to view Member list. But member can view their own details page only.</p> 
+            <img alt="member list" src="images/member/member_list.png"><br><br>           
+			<p>To view own detail click on <strong>View</strong> button. </p>
+			<h5><strong><li id="view_detail">View Detail:</li></strong></h5> 
+              
+			<img alt="view detail" src="images/member/member_view.png">
+             <br>
+            <br> 
+			<h5><strong><li id="view_detail">View Attendance:</li></strong></h5> 
+					<p>Staff member can also view attendance of particular member by clicking on<strong> View Attendance</strong> button.</p>
+			<img alt="view attendence" src="images/member/view-attendence.png">
+				<br>
+			<br> 
+            <hr>
+        </section>
+		<section id="activity">
+            <h4><strong>5) Activity:</strong></h4>
+            <p>Click on <strong>Activity</strong> to view activity list.</p> 
+            <img alt="" src="images/member/activity_list.png"><br><br>       <hr>
+        </section>
+		<section id="Class-schedule">
+            <h4><strong>6) Class Schedule:</strong></h4>
+            <p>Click on <strong>Class Schedule</strong> To view Class list of gym.</p> 
+            <img alt="" src="images/member/class_list.png"><br><br>
+				
+				<p>To view own class Schedule just click on <a href="#Schedule_List">Schedule List</a> Tab.</p>
+			<hr>
+        </section>
+		
+		<section id="assign-workouts">
+            <h4><strong>7) Assign Workouts:</strong></h4>
+            <p>Click on <strong>Assign Workouts</strong> to view own assigned workout list.</p>
+            <img alt="" src="images/member/assign_workout.png"><br><br>
+				
+			<hr>
+        </section>
+		<section id="daily-workout">
+            <h4><strong>8)Daily Workouts:</strong></h4>
+            <p>Click on <strong>Workouts</strong> to view your own workout and add new workout. Member can also manage daily workouts. To add new workout of member click on <strong>Add Workout</strong> Tab.</p> 
+            <img alt="" src="images/member/add_workout.png"><br><br>  
+			<p>Here member can see their own completed workouts.</p>
+			 <h5><strong><li>View Workout:</li> </strong></h5>
+			 <img alt="" src="images/member/view_workout.png"><br><br> 
+			 <p>Here member can also add their own measurement result. To Add measurement click on <strong>Add Measurement</strong> Tab.</p>
+			 <h5><strong><li>Add Measurement</li> </strong></h5>
+			 <img alt="" src="images/member/add_measurement.png"><br><br> 
+			 <p>Member can also view their own measurement result by Clicking on<a href="#view_measurement"> View Measurement</a> button.</p>
+			<hr>
+        </section>
+		<section id="Accountant">
+            <h4><strong>9) Accountant:</strong></h4>
+            <p>Click on <strong>Accountant</strong> to view Accountant list of gym. </p> 
+            <img alt="" src="images/member/accountant_list.png"><br><br>  
+				<p>Here member can see just list of all Accountant in gym.</p>
+			<hr>
+        </section>
+		<section id="payment">
+            <h4><strong>10) Fee Payment:</strong></h4>
+            <p>Click on <strong>Fee Payment	</strong> to view just own membership payment list.</p> 
+            <img alt="" src="images/member/membrship_payment.png"><br><br> 
+			<img alt="" src="images/member/MembershipPayment_paypal.png"><br><br> 
+			<img alt="" src="images/member/paypal_redirection.png"><br><br> 
+			<p>Enter the paid amount and click on add payment.It will redirect you to paypal page and after you can pay via paypal.
+ </p>
+			<hr>
+        </section>
+		<!-- <section id="payment">
+            <h4><strong>11) Payment:</strong></h4>
+            <p>Click on <strong>Payment	</strong> to view just own payment list.</p> 
+            <img alt="" src="images/member/paymentlist.png"><br><br>
+				 
+			<hr>
+        </section> -->
+		
+		<section id="message">
+            <h4><strong>12) Message:</strong></h4>
+            <p>Click on <strong>message</strong> to view all your message in inbox.</p> 
+            <img alt="" src="images/member/message_inbox.png"><br><br> 
+			<p>Here member can't send message to the other member and staff member.</p>
+			<hr>
+        </section>
+		<section id="notice">
+            <h4><strong>13) Notice:</strong></h4>
+            <p>Click on <strong>Notice</strong> to view notice list</p> 
+            <img alt="" src="images/member/notice_list.png"><br><br> 
+				<br>
+				<br>
+			<hr>
+        </section>
+		<section id="nutrition schedule">
+            <h4><strong>14) Nutrition Schedule:</strong></h4>
+            <p>Click on <strong>Nutrition Schedule</strong> to view your nutrition schedule </p>
+            <img alt="" src="images/member/nitrition_schedule.png"><br><br> 
+			<p>Here member can just view their own nutrition schedule.</p>
+			<hr>
+        </section>
+		<section id="reservation">
+            <h4><strong>15) Event:</strong></h4>
+            <p>Click on <strong>Event</strong> To view list of all event.</p> 
+            <img alt="" src="images/member/reservation_list.png"> <br><br>   <p>Here member can just view the list of all event.</p>
+
+             <hr>
+        </section>
+		
+		<section id="staff-profilepage">
+            <h4><strong>16) Account:</strong></h4>
+            <p>Click on <strong>Account</strong> to view own profile page.</p> 
+            <img alt="" src="images/member/member_profile.png"><br><br>      <p>Here member can also edit own profile. </p>
+             <hr>
+        </section>
+		<section id="staff-profilepage">
+            <h4><strong>17) Subscription History:</strong></h4>          
+            <img alt="" src="images/member/subscription_history.png"><br><br> <p>Here member can view their subscription history. </p>
+             <hr>
+        </section>
+		</section>
+		
+		
+		
+		</section>
+		<section id="accountant_view">
+			<h3><strong>F)  Accountant View:</strong></h3>
+			
+			<section id="Accountant-dashboard">
+            
+            <p>Click on <strong>Dashboard</strong> to view accountant dashboard.</p> 
+            <img alt="" src="images/accountant/dashboard.png"><br><br>       <p>We have already defined some menus in accountant view. The menus are restricted to accountants work area.</p>
+		   </section>
+		   <!-- <section id="staff-profilepage">
+           
+            <h5><strong> 1) Membership Payment </strong> </h5>
+			<img alt="Membership payment list" src="images/accountant/membership_payment.png"><br><br>
+            <p>It Shows list of all member's membership payment and you can also add offline payment and view invoice.</p>
+			<ul>
+				<li><strong>Pay</strong>: Accountant can also log membership fees. For that just click on Pay Button</li>
+				<img alt="display content of Fees" src="images/accountant/add_feepayment_popup.png"><br><br>
+				<ol>	
+					<li><strong>Paid Amount</strong>: Enter fees amount.</li>
+					<li><strong>Payment By</strong>: Select payment method.</li>
+				</ol>
+				<li><strong>View</strong>: Accountant can also view invoice of fees payment. For that just click on View Button.</li>
+				<img alt="display content of Fees" src="images/accountant/view_payment.png"><br><br>
+			</ul>
+            <img alt="" src="images/member/member_profile.png"><br><br>           
+			<p>Here member can also edit own profile. </p>
+             <hr>
+        </section> -->
+		   <section id="Invoice">
+            <h4><strong>1)  Payment:</strong></h4>
+			<p>Click on <strong>Payment</strong> to view all payment list.</p>
+			<img alt="add invoice" src="images/accountant/membership_payment.png"><br><br>
+			<h5><strong><li>Add Payment:</li></strong></h5>
+		    <img alt="add invoice" src="images/accountant/add_payment.png"><br><br>
+			<p>Accountant can make payment  entry for member.</p>
+            <p>Accountant can add or manage payment.</p>
+			<h5><strong><li>Income list:</li></strong></h5>
+		    <img alt="income list" src="images/accountant/income-list.png"><br><br>
+            <p>Accountant can also view list of all income.</p>
+			<h5><strong><li>Add Income:</li></strong></h5>
+		    <img alt="add income" src="images/accountant/add_income.png"><br><br>
+			<p>Here accountant can add more then one entry of income with amount. So that can add many entries for one invoice. To add new row click on <strong>Add Income Entry</strong> button. </p>
+            <p>Accountant can also add or manage income.</p>
+			<h5><strong><li>Expense list:</li></strong></h5>
+		    <img alt="Expense list" src="images/accountant/expense-list.png"><br><br>
+            <p>Accountant can also view list of all Expense.</p>
+			<h5><strong><li>Add Expense:</li></strong></h5>
+		    <img alt="add income" src="images/accountant/add_expense.png"><br><br>
+            <p>Accountant can also add or manage Expense.</p>
+             <hr>
+			 
+        </section>
+		
+		</section>		
+        <section id="FAQ" style="height: 700px;">
+          <h4><strong>G) FAQ </strong></h4>
+          	<p><strong>1) I Dont see Installer Page properly.No background image,no Next button nothing.</strong></p>
+          	<p>Make Sure you have <strong>.htaccess</strong> file on main directory[in gym_master folder].Where src,webroot,config directory[].</p>
+          	<p>If you already have <strong>.htaccess</strong> Make sure your host has mod_rewrite module on.Basically on apache server.</p>
+              
+          	<p>If you want to have any paid customization as per your requirements, you can contact us on <a href="">sales@mojoomla.com</a>.</p>
+			<p><strong>1) When i go to Payment pages it says : An Internal Error Has Occurred.</strong></p>
+			<p>For this you have to re-upload file <strong>paypal_class.php</strong>.Please upload file via <strong>c-pable</strong> file manager.</p>
+            
+        </section> 
+		  
+		<section id="setting-up-Language">
+          	<h3><strong>H) Setting Up Language</strong></h3>						
+				<p>Since V14 application supports 31 languages</p>
+				<p>To change the application language goto "Genereal Settings" menu and select <strong>system laguage</strong> as per your need and click on save button.</p>
+				<p>System language will change.If it did not changed, give it 5 min to reflect new settings.</p>
+				<p>You can set application to <strong>RTL</strong>.Select RTL checkbox to change app to RTL and click on save.</p>
+			
+		</section>      
+                    <!-- start-footer-->
+          <div id="footer"> © 2019 Mojoomla All Rights Reserved. </div>
+          <!-- end-footer -->
+        </section>
+		
+      </div>
+      <!-- end-side-content -->
+    </div>
+    <!-- start-footer-->
+    <div id="footer-sm"> © 2019 Mojoomla All Rights Reserved. </div>
+    <!-- end-footer -->
+    <div class="white-space"></div>
+  </section>
+  <!-- container -->
+  <!-- end-footer -->
+  <span id="scroll-top"><a class="scrollup"></a></span> </div>
+<!-- end-wrap -->
+<!-- End Document
+         ================================================== -->
+<script src="js/jquery.jcarousel.min.js"></script>
+<script type="text/javascript" src="js/doubletaptogo.js" ></script>
+<script type="text/javascript" src="js/cube-custom.js" ></script>
+
+
+</body>
+</html>
